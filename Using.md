@@ -1,6 +1,6 @@
 # Using core.memoize
 
-*note: see the page on [[Including]] core.memoize before you begin this section*
+*note: see the page on [including core.memoize](./Including.md) before you begin this section*
 
 ## Basic usage pattern
 
