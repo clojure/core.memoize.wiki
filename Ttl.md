@@ -6,7 +6,7 @@ The time-to-live cache is one that evicts items that are older than a time-to-li
 
 To create a core.memoize TTL-backed memoized function use the `clojure.core.memoize/ttl` function with an optional seed map or a `:ttl/threshold` parameter:
 
-    (memo/ttl function <seed> <:ttl/threshold number>)
+    (memo/ttl function <seed> <:ttl/threshold number-of-millis>)
 
 Example code is as follows:
 
@@ -15,7 +15,7 @@ Example code is as follows:
       (:require [clojure.core.memoize :as memo]))
 
     (def memoized-fun
-      (memo/ttl identity {} :ttl/threshold 3))
+      (memo/ttl identity {} :ttl/threshold 3000))
 ```
 
 The default `:ttl/threshold` value is 2 seconds before the TTL logic is applied.
